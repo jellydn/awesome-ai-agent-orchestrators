@@ -166,7 +166,7 @@ Tools that organize agent work around tasks, boards, or structured execution rat
 - [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) - Apache-2.0 Kanban planning, isolated agent workspaces, diff review, previews, and PRs. Upstream is sunsetting; retained as a historical reference.
 - [automaker](https://github.com/AutoMaker-Org/automaker) - MIT-licensed feature-oriented Kanban/worktree agent workflow; upstream states it is no longer actively maintained.
 
-## **Cloud Coding Agents & Remote Sessions**
+## **4. Cloud Coding Agents & Remote Sessions**
 
 Cloud coding agents execute tasks on **remote hosted development environments**, so sessions can continue after your laptop is closed. This section tracks first-party hosted agent services separately from desktop/terminal **orchestrators**. A cloud agent is not automatically a multi-agent orchestrator; the distinction matters when comparing products. Proprietary services are eligible here without a GitHub star requirement. GitHub-hosted open-source projects still follow the 1,000-star canonical-upstream rule.
 
@@ -183,7 +183,7 @@ Cloud coding agents execute tasks on **remote hosted development environments**,
 
 When researching additional services, record: **execution environment** (hosted VM/container vs local), **session persistence**, **parallel sessions**, **agent-to-agent delegation**, **GitHub/GitLab support**, **environment setup and secrets**, **test/preview capabilities**, **PR handoff**, **mobile/API access**, **team collaboration**, and **pricing or usage limits**. Distinguish true remote execution from a remote UI controlling an agent running on the user's machine. Prefer official product documentation and pricing pages; avoid inferring orchestration capabilities from a product name.
 
-## **ADE Performance Benchmarks**
+## **5. ADE Performance Benchmarks**
 
 An independent comparison by [ADEMark](https://ademark.dev/) tested 15 agent development environments on a **Mac mini M4 (16 GB)** using **Claude Opus 5.5, high effort** (first results, **12 November 2026**). The benchmark measures launch/responsiveness, memory and CPU usage, and token consumption. **Lower is better for each metric**; it is not a composite quality ranking or a measure of coding correctness.
 
@@ -203,7 +203,7 @@ An independent comparison by [ADEMark](https://ademark.dev/) tested 15 agent dev
 
 **Partially measured:** Claude Desktop, Capy, Cloudroom, and Superset (DNF). The image reports 15 ADEs and 12 tests; not all tests completed for all tools. Values above are transcribed from the published chart, not independently reproduced. Missing data is not zero. The benchmark's tool labels are not sufficient to establish canonical upstream repositories or eligibility under this list's 1,000-star rule.
 
-## **4. Companion Tools**
+## **6. Companion Tools**
 
 These are not necessarily Conductor replacements. They make a parallel-agent setup substantially better and are included because they complement the orchestrators above.
 
@@ -257,11 +257,11 @@ Beyond launching parallel agents, production-grade software factories need an in
 
 These are **evaluation criteria**, not claims that every listed orchestrator implements them. High PR volume and high AI spend are anecdotes, not quality benchmarks; compare measurable delivery outcomes and failure rates.
 
-## **6. Related Awesome Lists**
+## **7. Related Awesome Lists**
 
 - [andyrewlee/awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) - Broad directory covering terminal, desktop/web, swarm, autonomous, and infrastructure orchestrators.
 
-## **7. Contributions**
+## **8. Contributions**
 
 Contributions are welcome. The primary list is for tools that **coordinate multiple coding agents, sessions, tasks, or execution environments**. Companion tools may supervise, isolate, review, route, provide context, or otherwise materially support those orchestrated workflows.
 
@@ -275,7 +275,7 @@ Before submitting a project:
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## **8. Author**
+## **9. Author**
 
 **Dung Huynh**
 
@@ -284,7 +284,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 - X: [@jellydn](https://twitter.com/jellydn)
 - GitHub: [@jellydn](https://github.com/jellydn)
 
-## **9. Support**
+## **10. Support**
 
 Give this project a ⭐️ if it helps you discover a better way to run coding agents.
 
