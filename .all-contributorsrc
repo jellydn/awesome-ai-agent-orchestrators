@@ -1,0 +1,26 @@
+{
+  "files": [
+    "README.md"
+  ],
+  "imageSize": 100,
+  "commit": false,
+  "commitType": "docs",
+  "commitConvention": "angular",
+  "contributors": [
+    {
+      "login": "LindsayLiu777",
+      "name": "LindsayLiu777",
+      "avatar_url": "https://avatars.githubusercontent.com/u/189509646?v=4",
+      "profile": "https://github.com/LindsayLiu777",
+      "contributions": [
+        "doc"
+      ]
+    }
+  ],
+  "contributorsPerLine": 7,
+  "skipCi": true,
+  "repoType": "github",
+  "repoHost": "https://github.com",
+  "projectName": "awesome-ai-agent-orchestrators",
+  "projectOwner": "jellydn"
+}
