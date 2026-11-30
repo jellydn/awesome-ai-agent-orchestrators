@@ -86,6 +86,7 @@ The table emphasizes orchestration mechanics rather than declaring a single tool
 - [NeuralNomadsAI/CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - MIT-licensed desktop/browser cockpit for OpenCode with parallel project sessions, Git worktrees, and remote control.
 - [humanlayer/humanlayer](https://github.com/humanlayer/humanlayer) - Apache-2.0 collaborative coding-agent workspace for coordinating tasks, sessions, plans, reviews, and remote agent daemons.
 - [eneskirca/nodeterm](https://github.com/eneskirca/nodeterm) - BUSL-1.1 source-available spatial desktop workspace for running parallel coding-agent terminals with tmux persistence, agent status, and a task board.
+- [alookai/alook](https://github.com/alookai/alook) - Apache-2.0 workspace where people and locally running coding agents coordinate in shared rooms and channels.
 - [amplifthq/openmeld](https://github.com/amplifthq/openmeld) - MIT-licensed core for a human-and-agent collaboration workspace spanning desktop, web, and CLI; third-party components retain their own licenses.
 - [Delta](https://delta.dev/) - Proprietary Zed-team desktop/web workspace with synchronized agent threads, isolated Delta worktrees, in-context review, and multiplayer collaboration.
 - [supabitapp/supacode](https://github.com/supabitapp/supacode) - FSL-1.1 source-available macOS command center for running coding agents in parallel Git worktrees.
