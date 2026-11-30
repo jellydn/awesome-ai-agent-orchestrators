@@ -8,6 +8,15 @@
   "commitConvention": "angular",
   "contributors": [
     {
+      "login": "jellydn",
+      "name": "Dung Duc Huynh (Kaka)",
+      "avatar_url": "https://avatars.githubusercontent.com/u/870029?v=4",
+      "profile": "https://github.com/jellydn",
+      "contributions": [
+        "doc"
+      ]
+    },
+    {
       "login": "LindsayLiu777",
       "name": "LindsayLiu777",
       "avatar_url": "https://avatars.githubusercontent.com/u/189509646?v=4",

@@ -1,6 +1,6 @@
 # **Awesome AI Agent Orchestrators**
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
-[![All Contributors](https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square)](#contributors-)
+[![All Contributors](https://img.shields.io/badge/all_contributors-2-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
 _A curated list of awesome AI coding-agent orchestrators and the companion tools that make multi-agent development practical._
@@ -306,6 +306,7 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/e
 <table>
   <tbody>
     <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/jellydn"><img src="https://avatars.githubusercontent.com/u/870029?v=4&size=100" width="100px" height="100px" alt="jellydn"/><br /><sub><b>Dung Duc Huynh (Kaka)</b></sub></a><br /><a href="https://github.com/jellydn/awesome-ai-agent-orchestrators/commits?author=jellydn" title="Documentation">📖</a></td>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/LindsayLiu777"><img src="https://avatars.githubusercontent.com/u/189509646?v=4&size=100" width="100px" height="100px" alt="LindsayLiu777"/><br /><sub><b>LindsayLiu777</b></sub></a><br /><a href="https://github.com/jellydn/awesome-ai-agent-orchestrators/commits?author=LindsayLiu777" title="Documentation">📖</a></td>
     </tr>
   </tbody>
