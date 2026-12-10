@@ -1,0 +1,80 @@
+{
+  "projects": [
+    {
+      "repository": "tellahq/opensession",
+      "id": 1262723559,
+      "identityEvidence": "Previously excluded Open Session; exact upstream confirmed 2026-12-10",
+      "reason": "Below threshold in previous audit"
+    }
+  ],
+  "unresolved": [
+    {
+      "name": "Vicoa",
+      "reason": "Resolve explicit upstream identity from prior evidence or official documentation before checking eligibility"
+    },
+    {
+      "name": "Tempest",
+      "reason": "Resolve explicit upstream identity from prior evidence or official documentation before checking eligibility"
+    },
+    {
+      "name": "intentic",
+      "reason": "Resolve explicit upstream identity from prior evidence or official documentation before checking eligibility"
+    },
+    {
+      "name": "Termic",
+      "reason": "Resolve explicit upstream identity from prior evidence or official documentation before checking eligibility"
+    },
+    {
+      "name": "Aizen",
+      "reason": "Resolve explicit upstream identity from prior evidence or official documentation before checking eligibility"
+    },
+    {
+      "name": "Alas",
+      "reason": "Resolve explicit upstream identity from prior evidence or official documentation before checking eligibility"
+    },
+    {
+      "name": "Ateam",
+      "reason": "Resolve explicit upstream identity from prior evidence or official documentation before checking eligibility"
+    },
+    {
+      "name": "Octomux",
+      "reason": "Resolve explicit upstream identity from prior evidence or official documentation before checking eligibility"
+    },
+    {
+      "name": "Agentbox",
+      "reason": "Resolve explicit upstream identity from prior evidence or official documentation before checking eligibility"
+    },
+    {
+      "name": "Berd",
+      "reason": "Resolve explicit upstream identity from prior evidence or official documentation before checking eligibility"
+    },
+    {
+      "name": "Happy Engineering desktop",
+      "reason": "Resolve explicit upstream identity from prior evidence or official documentation before checking eligibility"
+    },
+    {
+      "name": "Bernstein",
+      "reason": "Resolve explicit upstream identity from prior evidence or official documentation before checking eligibility"
+    },
+    {
+      "name": "Open Multi-Agent",
+      "reason": "Resolve explicit upstream identity from prior evidence or official documentation before checking eligibility"
+    },
+    {
+      "name": "OpenAgents",
+      "reason": "Resolve explicit upstream identity from prior evidence or official documentation before checking eligibility"
+    },
+    {
+      "name": "Kanzo",
+      "reason": "Resolve explicit upstream identity from prior evidence or official documentation before checking eligibility"
+    },
+    {
+      "name": "Paperclip",
+      "reason": "Resolve explicit upstream identity from prior evidence or official documentation before checking eligibility"
+    },
+    {
+      "name": "Vercel Eve",
+      "reason": "Resolve explicit upstream identity from prior evidence or official documentation before checking eligibility"
+    }
+  ]
+}
