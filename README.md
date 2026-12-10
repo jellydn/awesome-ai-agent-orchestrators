@@ -60,6 +60,7 @@ Visual environments for coordinating coding agents. These range from parallel-se
 | [iPolloWork](https://github.com/Devin-AXIS/iPolloWork) | Source-available | Personal use | Commercial use restricted | BYO | Desktop | Multi-agent projects | — |
 | [bb](https://github.com/get-bb/bb) | MIT | Free / self-hosted | $0 | BYO | Desktop / Web / CLI / API | Worktrees | Web |
 | [Orca](https://github.com/stablyai/orca) | MIT | Free / self-hosted | $0 | BYO | Desktop / Mobile / CLI | Worktrees / SSH | ✅ |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | MIT | Free / open-source client | $0 | BYO | Desktop | Separate local sessions; shared project files | — |
 | [Paradev (formerly Superset)](https://github.com/ParadevAI/Paradev) | MIT | Free + Pro + Team | Free; Pro $20/seat/mo ($16 yearly); Team $60/seat/mo | BYO | Desktop / Mobile / CLI / SDK | Worktrees | Pro |
 | [Emdash](https://github.com/generalaction/emdash) | Apache-2.0 | Free / self-hosted | $0 | BYO | Desktop | Isolated workspaces | — |
 | [OpenChamber](https://github.com/openchamber/openchamber) | MIT | Free / self-hosted | $0 | BYO | Desktop / Web / Editor / Mobile | Worktrees | ✅ |
@@ -101,6 +102,7 @@ The table emphasizes orchestration mechanics rather than declaring a single tool
 - [Devin-AXIS/iPolloWork](https://github.com/Devin-AXIS/iPolloWork) - Source-available local-first desktop workbench for multi-engine agent teams, projects, and tasks.
 - [get-bb/bb](https://github.com/get-bb/bb) - Open-source agentic IDE with desktop, web, CLI, and HTTP API surfaces. Runs agent work in steerable threads and supports managed Git worktrees.
 - [stablyai/orca](https://github.com/stablyai/orca) - Open-source Agent Development Environment for running fleets of coding agents in parallel using your own subscriptions, with desktop, mobile, and remote runtime support.
+- [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) - MIT-licensed desktop workspace whose Commander coordinates installed coding agents such as Claude Code, Codex, and OpenCode in parallel local sessions.
 - [generalaction/emdash](https://github.com/generalaction/emdash) - Open-source agentic development environment for running multiple coding agents in parallel with any model provider.
 - [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) - Formerly Superset (same upstream repository ID); MIT-licensed IDE for running coding agents in parallel Git worktrees with diff review, automations, and remote hosts.
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - Open-source control surface for running coding-agent sessions across web, desktop, and mobile.
