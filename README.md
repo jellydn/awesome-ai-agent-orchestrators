@@ -264,6 +264,7 @@ These are **evaluation criteria**, not claims that every listed orchestrator imp
 ## **7. Related Awesome Lists**
 
 - [andyrewlee/awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) - Broad directory covering terminal, desktop/web, swarm, autonomous, and infrastructure orchestrators.
+- [Ghosts/awesome-multi-agent-ides](https://github.com/Ghosts/awesome-multi-agent-ides) - IDEs and workspaces for running several coding agents at once.
 
 ## **8. Contributions**
 
