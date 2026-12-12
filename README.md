@@ -218,6 +218,7 @@ These are not necessarily Conductor replacements. They make a parallel-agent set
 - [nkzw-tech/codiff](https://github.com/nkzw-tech/codiff) - Agent-aware code review/diff tool used in `my-ai-tools`, with configurable agent backends and review-comment workflows.
 - [ctxrs/ctx](https://github.com/ctxrs/ctx) - Open-source local index and search layer for past coding-agent sessions, with SQLite-backed history and MCP access.
 - [kaitranntt/ccs](https://github.com/kaitranntt/ccs) - MIT-licensed Claude Code Switch profile manager with multi-account support, OAuth providers, API profiles, a visual dashboard, and concurrent provider workflows.
+- [kapilnchauhan77/aops](https://github.com/kapilnchauhan77/aops) - MIT-licensed CLI that routes tasks between coding agents, passes failure context to the next agent when available, and excludes the builder from review.
 - [vercel-labs/fx](https://github.com/vercel-labs/fx) - Tiny, open, embeddable native coding agent with ACP, MCP, skills, and subagents.
 
 ### Review & Diff
