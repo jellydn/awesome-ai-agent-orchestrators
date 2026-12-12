@@ -24,6 +24,15 @@
       "contributions": [
         "doc"
       ]
+    },
+    {
+      "login": "Ghosts",
+      "name": "Caden Sumner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2401816?v=4",
+      "profile": "https://cadensumner.com",
+      "contributions": [
+        "doc"
+      ]
     }
   ],
   "contributorsPerLine": 7,
