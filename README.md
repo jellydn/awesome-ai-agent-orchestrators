@@ -279,6 +279,8 @@ Before submitting a project:
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+The [deterministic audit pipeline](docs/audit.md) checks upstream repository metadata and external links weekly. Review the dated GitHub Actions reports before changing eligibility, prices, descriptions, or the verification date.
+
 ## **9. Author**
 
 **Dung Huynh**

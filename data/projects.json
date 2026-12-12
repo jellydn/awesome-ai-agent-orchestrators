@@ -1,0 +1,709 @@
+{
+  "minimumStars": 1000,
+  "projects": [
+    {
+      "repository": "aaif-goose/goose",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "6. Companion Tools",
+      "pricingSources": []
+    },
+    {
+      "repository": "agent-of-empires/agent-of-empires",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "Aider-AI/aider",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "6. Companion Tools",
+      "pricingSources": []
+    },
+    {
+      "repository": "alookai/alook",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "amplifthq/openmeld",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "MIT core; third-party terms"
+    },
+    {
+      "repository": "AndyMik90/Aperant",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "anomalyco/opencode",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "6. Companion Tools",
+      "pricingSources": []
+    },
+    {
+      "repository": "anthropics/claude-code",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "6. Companion Tools",
+      "pricingSources": []
+    },
+    {
+      "repository": "ApodexAI/FrontierAgent",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "3. Kanban & Workflow Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "asheshgoplani/agent-deck",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "Ataraxy-Labs/opensessions",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "AutoMaker-Org/automaker",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "3. Kanban & Workflow Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "automazeio/ccpm",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "awslabs/cli-agent-orchestrator",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "block/buzz",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "3. Kanban & Workflow Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "BloopAI/vibe-kanban",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "3. Kanban & Workflow Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "ChesterRa/cccc",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "codeaholicguy/ai-devkit",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "coder/xum",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "coollabsio/jean",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "ctxrs/ctx",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "6. Companion Tools",
+      "pricingSources": []
+    },
+    {
+      "repository": "dagger/container-use",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "6. Companion Tools",
+      "pricingSources": []
+    },
+    {
+      "repository": "Danau5tin/multi-agent-coding-system",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "dandavison/delta",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "6. Companion Tools",
+      "pricingSources": []
+    },
+    {
+      "repository": "Devin-AXIS/iPolloWork",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "Source-available"
+    },
+    {
+      "repository": "earendil-works/pi",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "6. Companion Tools",
+      "pricingSources": []
+    },
+    {
+      "repository": "egoist/waku",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "EKKOLearnAI/ekko-studio",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "BSL-1.1"
+    },
+    {
+      "repository": "Emanuele-web04/synara",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "MIT"
+    },
+    {
+      "repository": "eneskirca/nodeterm",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "BUSL-1.1 source-available"
+    },
+    {
+      "repository": "first-fluke/oh-my-agent",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "fynnfluegge/agtx",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "gastownhall/gascity",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "3. Kanban & Workflow Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "gastownhall/gastown",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "3. Kanban & Workflow Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "generalaction/emdash",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "Apache-2.0"
+    },
+    {
+      "repository": "get-bb/bb",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "MIT"
+    },
+    {
+      "repository": "getpaseo/paseo",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "Apache-2.0"
+    },
+    {
+      "repository": "golutra/golutra",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "BSL-1.1"
+    },
+    {
+      "repository": "google-gemini/gemini-cli",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "6. Companion Tools",
+      "pricingSources": []
+    },
+    {
+      "repository": "GreenSheep01201/claw-empire",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "3. Kanban & Workflow Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "hardbeat920/monocode",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "HarnessMD/munder-difflin",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "herdrdev/herdr",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "HKUDS/DeepCode",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "3. Kanban & Workflow Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "humanlayer/humanlayer",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "Apache-2.0"
+    },
+    {
+      "repository": "johannesjo/parallel-code",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "MIT"
+    },
+    {
+      "repository": "just-every/code",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "kaitranntt/ccs",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "6. Companion Tools",
+      "pricingSources": []
+    },
+    {
+      "repository": "Kc1t/alethe-agents",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "AGPL-3.0-or-later"
+    },
+    {
+      "repository": "kdlbs/kandev",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "3. Kanban & Workflow Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "manaflow-ai/cmux",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "mastra-ai/mastra",
+      "id": 839037098,
+      "source": "README.md",
+      "identityEvidence": "Confirmed GitHub repository metadata on 2026-12-10",
+      "section": "3. Kanban & Workflow Orchestrators",
+      "pricingSources": [
+        "https://mastra.ai/factory"
+      ]
+    },
+    {
+      "repository": "mattpocock/sandcastle",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "3. Kanban & Workflow Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "max-sixty/worktrunk",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "modelcontextprotocol/servers",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "6. Companion Tools",
+      "pricingSources": []
+    },
+    {
+      "repository": "modem-dev/hunk",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "6. Companion Tools",
+      "pricingSources": []
+    },
+    {
+      "repository": "mvschwarz/openrig",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "NanmiCoder/cc-haha",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "Community Source"
+    },
+    {
+      "repository": "NeuralNomadsAI/CodeNomad",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "MIT"
+    },
+    {
+      "repository": "nimbalyst/nimbalyst",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "MIT"
+    },
+    {
+      "repository": "nkzw-tech/codiff",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "6. Companion Tools",
+      "pricingSources": []
+    },
+    {
+      "repository": "omnigent-ai/omnigent",
+      "id": 1266212515,
+      "source": "README.md",
+      "identityEvidence": "Confirmed GitHub repository metadata on 2026-12-10",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "Apache-2.0"
+    },
+    {
+      "repository": "openai/codex",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "6. Companion Tools",
+      "pricingSources": []
+    },
+    {
+      "repository": "openchamber/openchamber",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "MIT"
+    },
+    {
+      "repository": "OrchestratorInc/agent-orchestrator",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "ParadevAI/Paradev",
+      "id": 1080370450,
+      "source": "README.md",
+      "identityEvidence": "Confirmed GitHub repository metadata on 2026-12-10",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "MIT"
+    },
+    {
+      "repository": "pingdotgg/t3code",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "SeemSeam/claude_codex_bridge",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "smtg-ai/claude-squad",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "spacering-net/codeg",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "Apache-2.0"
+    },
+    {
+      "repository": "stablyai/orca",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "MIT"
+    },
+    {
+      "repository": "stagewise-io/stagewise",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "AGPL-3.0"
+    },
+    {
+      "repository": "standardagents/dmux",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "stellarlinkco/myclaude",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "supabitapp/supacode",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": [],
+      "claimedLicense": "FSL-1.1-ALv2"
+    },
+    {
+      "repository": "Tencent/LoopForge",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "3. Kanban & Workflow Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "tintinweb/pi-subagents",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "tobi/qmd",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "6. Companion Tools",
+      "pricingSources": []
+    },
+    {
+      "repository": "upstash/context7",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "6. Companion Tools",
+      "pricingSources": []
+    },
+    {
+      "repository": "vercel-labs/fx",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "6. Companion Tools",
+      "pricingSources": []
+    },
+    {
+      "repository": "Wilfred/difftastic",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "6. Companion Tools",
+      "pricingSources": []
+    },
+    {
+      "repository": "Yeachan-Heo/oh-my-claudecode",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "Yeachan-Heo/oh-my-codex",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "yohey-w/multi-agent-shogun",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "2. Terminal & TUI Orchestrators",
+      "pricingSources": []
+    },
+    {
+      "repository": "zeronsh/zeron",
+      "id": null,
+      "source": "README.md",
+      "identityEvidence": "Explicit curated upstream link; stable ID requires review",
+      "section": "1. Desktop & GUI Orchestrators",
+      "pricingSources": []
+    }
+  ]
+}
