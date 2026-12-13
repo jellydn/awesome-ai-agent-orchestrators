@@ -106,6 +106,7 @@ The table emphasizes orchestration mechanics rather than declaring a single tool
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - Open-source control surface for running coding-agent sessions across web, desktop, and mobile.
 - [nimbalyst/nimbalyst](https://github.com/nimbalyst/nimbalyst) - Visual workspace for Claude Code, Codex, and OpenCode with parallel worktrees, task tracking, visual editing, and mobile companions.
 - [coollabsio/jean](https://github.com/coollabsio/jean) - Development environment for AI agents across projects and Git worktrees.
+- [cyclecode-labs/releases](https://github.com/cyclecode-labs/releases) - CycleCode is a proprietary desktop preview that coordinates coding agents in Git worktrees and lets developers review diffs and validation results before accepting changes.
 - [johannesjo/parallel-code](https://github.com/johannesjo/parallel-code) - Desktop app for running Claude Code, Codex, and Gemini CLI side by side in isolated Git worktrees.
 - [Emanuele-web04/synara](https://github.com/Emanuele-web04/synara) - MIT-licensed local-first desktop workspace for parallel coding-agent sessions, Git worktrees, integrated terminals, previews, and change review.
 - [getpaseo/paseo](https://github.com/getpaseo/paseo) - Self-hosted multi-agent environment controllable from desktop, mobile, web, and CLI.
