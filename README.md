@@ -169,6 +169,7 @@ Tools that organize agent work around tasks, boards, or structured execution rat
 
 - [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) - Apache-2.0 Kanban planning, isolated agent workspaces, diff review, previews, and PRs. Upstream is sunsetting; retained as a historical reference.
 - [automaker](https://github.com/AutoMaker-Org/automaker) - MIT-licensed feature-oriented Kanban/worktree agent workflow; upstream states it is no longer actively maintained.
+- [yuzhang-zhong/Relay](https://github.com/yuzhang-zhong/Relay) - A source-available desktop workspace for coordinating Codex tasks, reviewing handoffs and rerunning affected steps.
 
 ## **4. Cloud Coding Agents & Remote Sessions**
 
