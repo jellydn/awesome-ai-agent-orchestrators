@@ -234,6 +234,7 @@ These are not necessarily Conductor replacements. They make a parallel-agent set
 - [tobi/qmd](https://github.com/tobi/qmd) - Local-first Markdown search and retrieval that can serve project knowledge to agents.
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) - Reference MCP servers and examples for extending agent tool access.
 - [upstash/context7](https://github.com/upstash/context7) - Up-to-date library documentation/context for coding agents through MCP.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Coding Agents
 
