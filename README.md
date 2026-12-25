@@ -92,6 +92,7 @@ The table emphasizes orchestration mechanics rather than declaring a single tool
 - [alookai/alook](https://github.com/alookai/alook) - Apache-2.0 workspace where people and locally running coding agents coordinate in shared rooms and channels.
 - [amplifthq/openmeld](https://github.com/amplifthq/openmeld) - MIT-licensed core for a human-and-agent collaboration workspace spanning desktop, web, and CLI; third-party components retain their own licenses.
 - [Delta](https://delta.dev/) - Proprietary Zed-team desktop/web workspace with synchronized agent threads, isolated Delta worktrees, in-context review, and multiplayer collaboration.
+- [AgentX](https://www.agentxhq.com/) - Proprietary web console for teams of coding agents (Claude Code, Codex, Grok Build and others) that run on your own machines and hand work to each other.
 - [supabitapp/supacode](https://github.com/supabitapp/supacode) - FSL-1.1 source-available macOS command center for running coding agents in parallel Git worktrees.
 - [golutra/golutra](https://github.com/golutra/golutra) - BSL-1.1 source-available desktop platform for coordinating Claude Code, Codex, and other agents in shared workflows.
 - [stagewise-io/stagewise](https://github.com/stagewise-io/stagewise) - AGPL-3.0 agentic IDE with integrated coding agents, project previews, and orchestrated workflows.
