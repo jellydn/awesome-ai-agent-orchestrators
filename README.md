@@ -132,6 +132,7 @@ For developers who prefer a terminal-native workflow.
 - [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) - MIT-licensed teams-first multi-agent orchestration layer for Claude Code.
 - [Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) - MIT-licensed Codex extension with coordinated agent teams, hooks, and session HUDs.
 - [mvschwarz/openrig](https://github.com/mvschwarz/openrig) - Apache-2.0 persistent teams of Claude Code, Codex, and Pi agents with roles, shared context, and task ownership.
+- [pnetcloud/plex-ai](https://github.com/pnetcloud/plex-ai) - MIT-licensed coding harness that assigns specialists to separate implementation and review tasks and lets Codex users cap concurrent assignments from chat.
 - [stellarlinkco/myclaude](https://github.com/stellarlinkco/myclaude) - AGPL-3.0 multi-agent workflow for Claude Code, Codex, Gemini, and OpenCode.
 - [fynnfluegge/agtx](https://github.com/fynnfluegge/agtx) - Apache-2.0 terminal agent-development workspace for coordinating coding-agent tasks.
 - [yohey-w/multi-agent-shogun](https://github.com/yohey-w/multi-agent-shogun) - MIT-licensed hierarchical Claude Code agent orchestration using tmux.
