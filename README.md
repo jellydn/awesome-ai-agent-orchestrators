@@ -68,6 +68,7 @@ Visual environments for coordinating coding agents. These range from parallel-se
 | [Synara](https://github.com/Emanuele-web04/synara) | MIT | Free / local | $0 | BYO | Desktop | Worktrees | — |
 | [Paseo](https://github.com/getpaseo/paseo) | Apache-2.0 | Free / self-hosted | $0 | BYO | Desktop / Web / CLI | Agent workspaces | ✅ |
 | [Conductor](https://www.conductor.build/) | Proprietary | Development resuming | Check current plans | BYO locally | Desktop / Cloud | Worktrees / cloud sandboxes | Cloud status unclear |
+| [Tesseract](https://tesseract.dev/) | Proprietary | Free + paid plans | Free; Plus $20/mo for more AI allowance | BYO / hosted | Desktop (macOS / Windows / Linux) / Web / iOS | Worktrees | ✅ |
 
 \* Published pricing can change. Entries with paid plans should be checked against the vendor's current pricing page.
 
@@ -110,6 +111,7 @@ The table emphasizes orchestration mechanics rather than declaring a single tool
 - [Emanuele-web04/synara](https://github.com/Emanuele-web04/synara) - MIT-licensed local-first desktop workspace for parallel coding-agent sessions, Git worktrees, integrated terminals, previews, and change review.
 - [getpaseo/paseo](https://github.com/getpaseo/paseo) - Self-hosted multi-agent environment controllable from desktop, mobile, web, and CLI.
 - [Conductor](https://www.conductor.build/) - Proprietary desktop orchestrator for parallel coding agents. After initially announcing a wind-down on November 4, 2026, founder Charlie Holtz announced on November 12 that development would continue at Meta, with regular updates resuming the following week. The earlier Conductor Cloud shutdown deadlines have not yet been explicitly clarified.
+- [Tesseract](https://tesseract.dev/) - Proprietary free desktop app (macOS, Windows, Linux) that runs 13 coding-agent frameworks, including Claude Code, Codex, Gemini CLI, and OpenCode, one per conversation, with Git worktrees, a code editor, a terminal, and agents on your own servers via the tesseract-agent CLI.
 
 - [AndyMik90/Aperant](https://github.com/AndyMik90/Aperant) - Parallel agent workspace supporting up to 12 agent terminals, self-validating QA, and conflict-aware merging.
 - [hardbeat920/monocode](https://github.com/hardbeat920/monocode) - Cross-platform Tauri desktop UI for running many coding-agent CLIs in parallel tabs using existing subscriptions.
