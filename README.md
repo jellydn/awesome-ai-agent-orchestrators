@@ -163,6 +163,7 @@ Tools that organize agent work around tasks, boards, or structured execution rat
 - [gastownhall/gastown](https://github.com/gastownhall/gastown) - MIT-licensed multi-agent coding workspace manager for coordinating concurrent work.
 - [gastownhall/gascity](https://github.com/gastownhall/gascity) - MIT-licensed SDK for building structured multi-agent coding workflows.
 - [ApodexAI/FrontierAgent](https://github.com/ApodexAI/FrontierAgent) - Apache-2.0 terminal agent framework with Agent Team mode.
+- [renjiegod/godbot](https://github.com/renjiegod/godbot) - Coordinates coding agents across machines on a shared work board and attaches test results to the original card for review.
 - [GreenSheep01201/claw-empire](https://github.com/GreenSheep01201/claw-empire) - Apache-2.0 local-first multi-agent office and task orchestration UI.
 - [kdlbs/kandev](https://github.com/kdlbs/kandev) - AGPL-3.0 self-hosted Kanban development environment with parallel agent tasks, review gates, and integrated diff review.
 - [mattpocock/sandcastle](https://github.com/mattpocock/sandcastle) - MIT-licensed TypeScript library for orchestrating coding agents in isolated sandboxes and merging their branches.
